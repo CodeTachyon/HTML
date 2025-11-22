@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "sensor-bb765",
+    "monitoring-device": "environment-monitoring-device",
+    "sensor": "sensor-bb765"
+  },
+  "targets": {},
+  "etags": {}
+}
